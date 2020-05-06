@@ -12,4 +12,8 @@ pdict	keys - Alternatives <br/>
             }
         }
 </script>`
-
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
